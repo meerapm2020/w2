@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Commissioner',sans-serif;
+    background:#f5f5f5;
+    color:#2f2f2f;
+}
+
+img{
+    max-width:100%;
+}
+
+.hero{
+    background:url("images/image-hero-desktop.jpg");
+    background-size:cover;
+    background-position:center;
+    height:400px;
+    padding:40px 100px;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.navbar h2{
+    color:white;
+}
+
+.navbar ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+}
+
+main{
+    max-width:730px;
+    margin:auto;
+    margin-top:-100px;
+}
+
+/* Project Card */
+
+.project-card{
+    background:white;
+    padding:50px;
+    border-radius:10px;
+    text-align:center;
+    position:relative;
+    margin-bottom:25px;
+}
+
+.logo{
+    position:absolute;
+    top:-28px;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+.project-card h1{
+    margin-top:20px;
+    margin-bottom:15px;
+}
+
+.project-card p{
+    color:#777;
+    line-height:1.7;
+}
+
+.buttons{
+    display:flex;
+    justify-content:space-between;
+    margin-top:30px;
+}
+
+.back-btn{
+    background:#3cb4ac;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    border-radius:30px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.bookmark-btn{
+    border:none;
+    background:#eee;
+    padding:15px 30px;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+/* Stats */
+
+.stats-card{
+    background:white;
+    padding:40px;
+    border-radius:10px;
+    margin-bottom:25px;
+}
+
+.stats{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:30px;
+}
+
+.stats h2{
+    margin-bottom:10px;
+}
+
+.stats p{
+    color:#777;
+}
+
+.progress{
+    height:12px;
+    background:#eee;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress-fill{
+    width:80%;
+    height:100%;
+    background:#3cb4ac;
+}
+
+/* About */
+
+.about{
+    background:white;
+    padding:45px;
+    border-radius:10px;
+}
+
+.about h2{
+    margin-bottom:30px;
+}
+
+.about p{
+    color:#777;
+    line-height:1.9;
+    margin-bottom:25px;
+}
+
+/* Reward Cards */
+
+.reward-card{
+    border:1px solid #ddd;
+    border-radius:10px;
+    padding:30px;
+    margin-top:30px;
+}
+
+.reward-header{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:20px;
+}
+
+.reward-header span{
+    color:#3cb4ac;
+    font-weight:700;
+}
+
+.reward-footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:20px;
+}
+
+.reward-footer h2{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.reward-footer span{
+    font-size:15px;
+    color:#777;
+}
+
+.reward-footer button{
+    background:#3cb4ac;
+    color:white;
+    border:none;
+    padding:14px 28px;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+.disabled{
+    opacity:.5;
+}
+
+.disabled button{
+    background:#999;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .hero{
+        padding:30px;
+        height:300px;
+    }
+
+    .navbar{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .navbar ul{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    main{
+        width:90%;
+    }
+
+    .buttons{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .stats{
+        flex-direction:column;
+        gap:25px;
+        text-align:center;
+    }
+
+    .reward-header,
+    .reward-footer{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:15px;
+    }
+}
